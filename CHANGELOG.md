@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.2.1](https://github.com/CourtHive/provider-config/compare/v1.2.0...v1.2.1) (2026-12-20)
+
+
+### Bug Fixes
+
+* **permissions:** gate explicit match check-in like other presence writes ([#160](https://github.com/CourtHive/provider-config/issues/160)) ([2812f23](https://github.com/CourtHive/provider-config/commit/2812f23f549e7e39e6921045fc08710c714d4ef1))
+
+
+### Documentation
+
+* keep the agent guide self-contained and ignore CLAUDE.local.md ([#145](https://github.com/CourtHive/provider-config/issues/145)) ([511fee9](https://github.com/CourtHive/provider-config/commit/511fee92a211eb47402972029198cde628745498))
+* **readme:** point agents and integrators to the factory skills ([#154](https://github.com/CourtHive/provider-config/issues/154)) ([aa29120](https://github.com/CourtHive/provider-config/commit/aa29120da2ca27272f6e6ed4491f32f2cb7026bd))
+
 ## [1.2.0](https://github.com/CourtHive/provider-config/compare/v1.1.0...v1.2.0) (2026-11-13)
 
 
