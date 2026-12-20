@@ -40,6 +40,7 @@ export const MUTATION_PERMISSIONS: Readonly<Record<string, keyof ProviderPermiss
   // 2026-08-23 production audit, is every one of them.
   checkInParticipant: 'canEditParticipantDetails',
   checkOutParticipant: 'canEditParticipantDetails',
+  setParticipantCheckInState: 'canEditParticipantDetails',
   toggleParticipantCheckInState: 'canEditParticipantDetails',
 
   // Officials (proxy via match-official assignment — there's no dedicated
